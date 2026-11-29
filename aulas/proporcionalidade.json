@@ -1,0 +1,102 @@
+{
+  "format": "myteacher-lesson",
+  "version": 1,
+  "publishedAt": "2026-11-29T23:40:27.511Z",
+  "updatedAt": "2026-11-29T23:40:27.511Z",
+  "complete": true,
+  "lesson": {
+    "id": "proporcionalidade",
+    "title": "Razão e proporcionalidade",
+    "objective": "Usar a razão unitária para resolver situações de proporcionalidade direta e reconhecer uma taxa fixa.",
+    "summary": "Encontre o valor por unidade e reconheça quando uma relação é proporcional.",
+    "subject": "Matemática",
+    "minutes": 9,
+    "source": "library",
+    "plan": [
+      {
+        "title": "Quanto corresponde a uma unidade?",
+        "goal": "Encontrar a taxa unitária e aplicá-la a outra quantidade."
+      },
+      {
+        "title": "Quando dobrar não dobra o total",
+        "goal": "Separar uma tarifa fixa de uma parcela proporcional."
+      }
+    ],
+    "steps": [
+      {
+        "id": "taxa-unitaria",
+        "title": "Quanto corresponde a uma unidade?",
+        "explanation": "Quando a relação é diretamente proporcional, dividir a quantidade total pelo número de unidades revela o valor correspondente a uma unidade. Multiplique essa taxa pela nova quantidade para encontrar o novo total.",
+        "example": "Quatro metros de tecido custam R$ 36, ao mesmo preço por metro. Um metro custa R$ 9. Sete metros custam 7 × R$ 9 = R$ 63.",
+        "question": "Três carregadores iguais usam juntos 18 W. Todos usam a mesma potência. Quanto usam cinco carregadores?",
+        "options": [
+          "20 W",
+          "90 W",
+          "30 W"
+        ],
+        "answer": 2,
+        "feedback": [
+          "Adicionar dois carregadores acrescenta a potência de duas unidades, não somente 2 W.",
+          "18 W é a potência de três carregadores juntos. Para multiplicar por cinco, use a potência individual.",
+          "Cada carregador usa 18 ÷ 3 = 6 W. Cinco carregadores usam 30 W."
+        ],
+        "hints": [
+          "Determine a potência de um único carregador.",
+          "Divida 18 W por 3 antes de multiplicar pelo número de novos carregadores."
+        ],
+        "purpose": "Encontrar a taxa unitária e aplicá-la a outra quantidade.",
+        "review": {
+          "question": "Oito caixas idênticas armazenam 96 latas no total. Quantas latas cabem em cinco caixas desse tipo?",
+          "options": [
+            "60",
+            "93",
+            "480"
+          ],
+          "answer": 0,
+          "feedback": [
+            "Cada caixa guarda 96 ÷ 8 = 12 latas. Cinco caixas guardam 60 latas.",
+            "Tirar três caixas reduz a capacidade em três vezes o que cabe em uma caixa.",
+            "Para multiplicar por cinco, use a capacidade de uma caixa. O total de 96 é para oito caixas."
+          ]
+        }
+      },
+      {
+        "id": "comparar-taxas",
+        "title": "Quando dobrar não dobra o total",
+        "explanation": "Uma relação diretamente proporcional tem razão constante entre grandezas. Quando existe um valor inicial fixo além do valor por unidade, a razão entre o total e as unidades muda. Compare a taxa em mais de um tamanho de pedido.",
+        "example": "Uma gráfica cobra R$ 4 por cartaz e R$ 12 por pedido. Seis cartazes custam R$ 36 e doze custam R$ 60. Ao dobrar a quantidade, somente a parcela variável dobra.",
+        "question": "Um serviço cobra R$ 10 de entrega e R$ 3 por item. Um pedido passa de quatro para oito itens. O que acontece com o valor total?",
+        "options": [
+          "Dobra, pois o preço de cada item é constante.",
+          "Passa de R$ 22 para R$ 34, porque a entrega é cobrada uma vez.",
+          "Aumenta apenas R$ 3, pois o valor da entrega fica igual."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A parcela dos itens dobra. Como a entrega permanece R$ 10, o total passa de R$ 22 para R$ 34.",
+          "Ao passar de quatro para oito itens, o valor dos itens dobra e a taxa fixa fica igual.",
+          "São quatro itens a mais, cada um a R$ 3. Logo o total cresce R$ 12."
+        ],
+        "hints": [
+          "Calcule primeiro o preço dos itens, depois acrescente a entrega.",
+          "Com quatro itens, a parte variável custa R$ 12. Com oito, custa R$ 24."
+        ],
+        "purpose": "Separar uma tarifa fixa de uma parcela proporcional.",
+        "review": {
+          "question": "Uma corrida custa R$ 6 de tarifa inicial mais R$ 2 por quilômetro. Uma corrida tem o dobro da distância de outra. Para distâncias positivas, como ficam os preços?",
+          "options": [
+            "O preço dobra em todos os casos.",
+            "O preço fica igual porque a tarifa inicial é a mesma.",
+            "A parte por quilômetro dobra, mas o preço total fica abaixo do dobro."
+          ],
+          "answer": 2,
+          "feedback": [
+            "No dobro do preço entraria a tarifa inicial duas vezes. A corrida mais longa paga essa tarifa apenas uma vez.",
+            "A parcela por quilômetro aumenta. A tarifa inicial permanece, mas o total muda.",
+            "A parcela que depende da distância dobra, enquanto os R$ 6 só entram uma vez."
+          ]
+        }
+      }
+    ]
+  }
+}
