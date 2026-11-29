@@ -1,0 +1,107 @@
+{
+  "format": "myteacher-lesson",
+  "version": 1,
+  "publishedAt": "2026-11-29T23:40:27.513Z",
+  "updatedAt": "2026-11-29T23:40:27.513Z",
+  "complete": true,
+  "lesson": {
+    "id": "porcentagem",
+    "title": "Porcentagens e mudanças de preço",
+    "objective": "Converter uma porcentagem em proporção e recalcular a base quando mudanças são sucessivas.",
+    "summary": "Calcule descontos e identifique a base de mudanças sucessivas.",
+    "subject": "Matemática",
+    "minutes": 9,
+    "source": "library",
+    "plan": [
+      {
+        "title": "Porcentagem de um valor",
+        "goal": "Identificar o preço de referência e separar desconto de preço final."
+      },
+      {
+        "title": "A base muda",
+        "goal": "Aplicar cada porcentagem ao valor de referência da etapa correspondente."
+      }
+    ],
+    "steps": [
+      {
+        "id": "desconto",
+        "title": "Porcentagem de um valor",
+        "explanation": "O símbolo % significa “por cem”. Logo, 15% corresponde a 15/100, ou 0,15. Em um desconto, essa proporção indica a parte retirada do preço de referência.",
+        "example": "Um livro de R$ 80 com 15% de desconto fica R$ 12 mais barato, pois 0,15 × R$ 80 = R$ 12. O novo preço é R$ 68.",
+        "question": "Uma mochila de R$ 150 está com 20% de desconto. Qual é seu preço final?",
+        "options": [
+          "R$ 120",
+          "R$ 130",
+          "R$ 30"
+        ],
+        "answer": 0,
+        "feedback": [
+          "O desconto é 0,20 × R$ 150 = R$ 30. Subtraindo R$ 30, o preço final é R$ 120.",
+          "20% depende do valor original. Nesta mochila, a queda não é de R$ 20, mas de R$ 30.",
+          "R$ 30 é o valor retirado. O cliente paga o que sobra depois da subtração."
+        ],
+        "hints": [
+          "Converta 20% em 20/100 ou em 0,20.",
+          "O desconto é R$ 30. Encontre o valor que permanece depois de aplicá-lo."
+        ],
+        "purpose": "Identificar o preço de referência e separar desconto de preço final.",
+        "review": {
+          "question": "Uma assinatura de R$ 240 recebe 25% de desconto. Quanto o cliente paga?",
+          "options": [
+            "R$ 215",
+            "R$ 180",
+            "R$ 60"
+          ],
+          "answer": 1,
+          "feedback": [
+            "25% de R$ 240 equivale a um quarto do preço, ou R$ 60.",
+            "R$ 60 são descontados, restando R$ 180 a pagar.",
+            "R$ 60 é o desconto. O valor pago é R$ 240 menos R$ 60."
+          ]
+        },
+        "visual": {
+          "type": "fraction",
+          "numerator": 2,
+          "denominator": 10
+        }
+      },
+      {
+        "id": "mudancas-sucessivas",
+        "title": "A base muda",
+        "explanation": "Em mudanças sucessivas, a segunda porcentagem incide sobre o valor que resulta da primeira mudança. Um aumento de x% multiplica por 1 + x/100. Uma queda de x% multiplica por 1 − x/100.",
+        "example": "Um preço de R$ 100 que sobe 10% passa a R$ 110. Se depois cai 10%, a queda vale R$ 11 e o preço termina em R$ 99.",
+        "question": "Um produto de R$ 200 sobe 25% e, em seguida, recebe um desconto de 20% sobre o novo preço. Qual é o valor final?",
+        "options": [
+          "R$ 210",
+          "R$ 160",
+          "R$ 200"
+        ],
+        "answer": 2,
+        "feedback": [
+          "Somar 25% e subtrair 20% usaria a mesma base. O desconto incide sobre o preço já aumentado.",
+          "R$ 160 é o valor após um desconto aplicado ao preço inicial. Primeiro, o preço aumenta para R$ 250.",
+          "O aumento leva a R$ 250. O desconto sobre R$ 250 vale R$ 50, então o preço volta a R$ 200."
+        ],
+        "hints": [
+          "Aplique o aumento e anote o preço intermediário.",
+          "O produto passou a R$ 250. Calcule o desconto de 20% sobre esses R$ 250."
+        ],
+        "purpose": "Aplicar cada porcentagem ao valor de referência da etapa correspondente.",
+        "review": {
+          "question": "Uma biblioteca tinha 500 livros. O acervo cresceu 20% e, no ano seguinte, diminuiu 10%. Qual foi o tamanho final do acervo?",
+          "options": [
+            "540 livros",
+            "550 livros",
+            "600 livros"
+          ],
+          "answer": 0,
+          "feedback": [
+            "O crescimento leva a 600 livros. A redução de 10% retira 60, restando 540 livros.",
+            "550 supõe que a redução foi de 50 livros, mas 10% agora incidem sobre 600 livros.",
+            "600 é o total após o crescimento. A redução seguinte deve ser calculada sobre esse valor."
+          ]
+        }
+      }
+    ]
+  }
+}
