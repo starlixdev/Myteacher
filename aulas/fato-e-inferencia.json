@@ -1,0 +1,102 @@
+{
+  "format": "myteacher-lesson",
+  "version": 1,
+  "publishedAt": "2026-11-29T23:40:27.517Z",
+  "updatedAt": "2026-11-29T23:40:27.517Z",
+  "complete": true,
+  "lesson": {
+    "id": "fato-e-inferencia",
+    "title": "Evidência e inferência na leitura",
+    "objective": "Inferir a partir de pistas e reconhecer quando uma evidência não sustenta uma conclusão causal.",
+    "summary": "Separe o que o texto afirma, o que sugere e o que ainda é incerto.",
+    "subject": "Linguagens",
+    "minutes": 8,
+    "source": "library",
+    "plan": [
+      {
+        "title": "Uma conclusão precisa de pistas",
+        "goal": "Distinguir informação explícita de inferência apoiada em evidências."
+      },
+      {
+        "title": "Sequência e causa",
+        "goal": "Separar um resultado observado de uma explicação causal."
+      }
+    ],
+    "steps": [
+      {
+        "id": "pistas",
+        "title": "Uma conclusão precisa de pistas",
+        "explanation": "Uma afirmação explícita pode ser localizada no texto. Uma inferência liga pistas para chegar a uma conclusão plausível. Para testar a inferência, procure outra explicação que também seja compatível com as pistas.",
+        "example": "“Caio deixou o guarda-chuva pingando no corredor.” Sabemos que o guarda-chuva estava molhado. É possível que tenha chovido, e a frase não diz onde ou como ele se molhou.",
+        "question": "“Antes da apresentação, Iara releu suas anotações e testou o projetor.” Qual afirmação é uma inferência plausível apoiada pelas pistas?",
+        "options": [
+          "Iara testou o projetor.",
+          "Iara estava se preparando para a apresentação.",
+          "Iara esqueceu o que precisava dizer."
+        ],
+        "answer": 1,
+        "feedback": [
+          "O teste do projetor aparece explicitamente na frase. A pergunta pede uma conclusão apoiada pelas ações.",
+          "As duas ações feitas antes da apresentação apoiam a inferência de que Iara estava se preparando.",
+          "Reler anotações também faz parte de uma preparação comum. A frase não oferece pistas de que Iara esqueceu seu conteúdo."
+        ],
+        "hints": [
+          "Procure uma conclusão que vá além de repetir uma frase, mas possa ser justificada.",
+          "Tanto reler as anotações quanto testar o projetor são ações que apontam para a mesma intenção."
+        ],
+        "purpose": "Distinguir informação explícita de inferência apoiada em evidências.",
+        "review": {
+          "question": "“Na saída, Bia conferiu o relógio três vezes e perguntou ao motorista se faltava muito.” Qual conclusão tem apoio, mas não está explícita?",
+          "options": [
+            "Bia parecia preocupada com o tempo.",
+            "Bia tinha uma reunião às 14h.",
+            "Bia perguntou se faltava muito."
+          ],
+          "answer": 0,
+          "feedback": [
+            "Conferir o relógio repetidamente e perguntar sobre o tempo restante apoiam essa interpretação.",
+            "O texto não fala de uma reunião nem de seu horário. Isso acrescenta detalhes sem evidência.",
+            "Essa pergunta é relatada diretamente. A questão pede uma conclusão apoiada pelo comportamento."
+          ]
+        }
+      },
+      {
+        "id": "causa-e-conclusao",
+        "title": "Sequência e causa",
+        "explanation": "Quando uma mudança vem antes de um resultado, ela pode ser uma explicação. Para sustentar que a mudança causou o resultado, compare com casos semelhantes e considere o que mais mudou no mesmo período.",
+        "example": "Uma escola abriu a biblioteca mais cedo e registrou mais visitas em março. Como também lançou um clube de leitura no mês, a contagem sozinha não permite separar o efeito das duas mudanças.",
+        "question": "Um aplicativo mudou sua tela inicial em maio. No mesmo mês, os acessos cresceram e uma campanha passou a anunciar o aplicativo. Qual conclusão é defensável?",
+        "options": [
+          "A nova tela causou todo o crescimento.",
+          "A campanha causou todo o crescimento.",
+          "Os acessos cresceram, mas os dados citados não isolam o efeito da tela e da campanha."
+        ],
+        "answer": 2,
+        "feedback": [
+          "A tela pode ter influenciado os acessos. A campanha ocorreu no mesmo mês e também é uma explicação possível.",
+          "A campanha pode ter influenciado os acessos. Falta uma comparação que separe seu efeito do efeito da tela.",
+          "O aumento é observado. Para estudar a causa, é preciso comparar situações em que as mudanças tenham efeitos distinguíveis."
+        ],
+        "hints": [
+          "Identifique quantas mudanças ocorreram quando o resultado foi observado.",
+          "Um resultado simultâneo a duas mudanças não revela a contribuição de cada uma."
+        ],
+        "purpose": "Separar um resultado observado de uma explicação causal.",
+        "review": {
+          "question": "Uma turma passou a usar um novo caderno de exercícios. As notas subiram no mesmo mês em que o professor ofereceu plantões extras. O que a notícia permite concluir?",
+          "options": [
+            "Somente o caderno explica o aumento.",
+            "As notas subiram e o texto não basta para atribuir a melhora a uma única mudança.",
+            "O plantão explica toda a melhora."
+          ],
+          "answer": 1,
+          "feedback": [
+            "O caderno e os plantões começaram no mesmo período. A notícia não separa os efeitos.",
+            "O aumento é relatado. A causa entre as duas mudanças, ou a combinação delas, permanece incerta.",
+            "Os plantões são uma explicação possível, mas o estudo precisaria de uma comparação para separar seu efeito."
+          ]
+        }
+      }
+    ]
+  }
+}
