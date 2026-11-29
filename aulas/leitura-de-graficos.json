@@ -1,0 +1,117 @@
+{
+  "format": "myteacher-lesson",
+  "version": 1,
+  "publishedAt": "2026-11-29T23:40:27.516Z",
+  "updatedAt": "2026-11-29T23:40:27.516Z",
+  "complete": true,
+  "lesson": {
+    "id": "leitura-de-graficos",
+    "title": "Leitura de gráficos e médias",
+    "objective": "Distinguir valores e variações em um gráfico e calcular uma média a partir dos totais de cada grupo.",
+    "summary": "Compare valores e interprete médias com grupos de tamanhos diferentes.",
+    "subject": "Matemática",
+    "minutes": 10,
+    "source": "library",
+    "plan": [
+      {
+        "title": "O maior valor e o maior aumento",
+        "goal": "Interpretar a variação entre categorias consecutivas de um gráfico."
+      },
+      {
+        "title": "Médias de grupos de tamanhos diferentes",
+        "goal": "Calcular uma média combinada respeitando a quantidade de observações."
+      }
+    ],
+    "steps": [
+      {
+        "id": "valor-e-aumento",
+        "title": "O maior valor e o maior aumento",
+        "explanation": "A altura de uma barra indica um valor, conforme a escala e a unidade. Para medir quanto um valor aumentou de um momento para outro, subtraia o valor inicial do valor final em cada intervalo.",
+        "example": "Uma loja teve 10, 16 e 18 pedidos em três dias consecutivos. O terceiro dia teve mais pedidos, e o maior aumento ocorreu do primeiro para o segundo dia: 16 − 10 = 6.",
+        "question": "Uma biblioteca registrou 12 empréstimos na segunda, 19 na terça, 21 na quarta e 25 na quinta. Entre quais dias ocorreu o maior aumento?",
+        "options": [
+          "Terça para quarta",
+          "Quarta para quinta",
+          "Segunda para terça"
+        ],
+        "answer": 2,
+        "feedback": [
+          "O aumento de terça para quarta foi 2. Compare com as outras duas diferenças.",
+          "Quinta tem o maior total, mas de quarta para quinta o aumento foi 4.",
+          "O aumento foi 7 entre segunda e terça. É maior que os outros aumentos de 2 e 4."
+        ],
+        "hints": [
+          "Compare as diferenças entre dias vizinhos.",
+          "As três diferenças são 19 − 12, 21 − 19 e 25 − 21."
+        ],
+        "purpose": "Interpretar a variação entre categorias consecutivas de um gráfico.",
+        "review": {
+          "question": "Uma postagem teve 30, 28, 31 e 35 visualizações nos quatro primeiros dias. Entre quais dias houve o maior aumento?",
+          "options": [
+            "Do dia 1 para o dia 2",
+            "Do dia 2 para o dia 3",
+            "Do dia 3 para o dia 4"
+          ],
+          "answer": 2,
+          "feedback": [
+            "De 30 para 28 há uma queda de 2 visualizações.",
+            "De 28 para 31 há um aumento de 3. O intervalo seguinte tem um aumento maior.",
+            "De 31 para 35 há um aumento de 4, maior que o aumento de 3 do intervalo anterior."
+          ]
+        },
+        "visual": {
+          "type": "bars",
+          "labels": [
+            "Segunda",
+            "Terça",
+            "Quarta",
+            "Quinta"
+          ],
+          "values": [
+            12,
+            19,
+            21,
+            25
+          ]
+        }
+      },
+      {
+        "id": "media-com-grupos",
+        "title": "Médias de grupos de tamanhos diferentes",
+        "explanation": "A média de todas as pessoas de dois grupos é o total dos valores dividido pelo número total de pessoas. Para recuperar o total de cada grupo, multiplique a média pelo tamanho do grupo.",
+        "example": "Duas pessoas leram em média 7 livros e três leram em média 2. Os grupos leram 14 e 6 livros. A média das cinco pessoas é (14 + 6) ÷ 5 = 4.",
+        "question": "Quatro alunos resolveram em média 8 problemas. Outros seis resolveram em média 13 problemas. Qual é a média de problemas resolvidos pelos dez alunos?",
+        "options": [
+          "11",
+          "10,5",
+          "21"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Os dois grupos resolveram 32 + 78 = 110 problemas no total. Dividindo por 10 alunos, a média é 11.",
+          "10,5 é a média simples entre 8 e 13. Os grupos têm tamanhos diferentes, então precisam contribuir em proporções diferentes.",
+          "Somar as duas médias não dá a média do grupo inteiro. Primeiro recupere os totais de cada grupo."
+        ],
+        "hints": [
+          "Descubra o total de problemas resolvidos por cada grupo.",
+          "Os grupos resolveram 4 × 8 e 6 × 13 problemas. Some e divida pelo total de alunos."
+        ],
+        "purpose": "Calcular uma média combinada respeitando a quantidade de observações.",
+        "review": {
+          "question": "Um ciclista percorreu em média 6 km por dia nos primeiros dois dias e 9 km por dia nos quatro dias seguintes. Qual foi a média diária nos seis dias?",
+          "options": [
+            "7,5 km",
+            "9 km",
+            "8 km"
+          ],
+          "answer": 2,
+          "feedback": [
+            "7,5 é a média simples de 6 e 9. O ciclista passou mais dias pedalando 9 km em média.",
+            "9 km é a média dos últimos quatro dias. Ela precisa ser combinada com os dois primeiros.",
+            "Nos dois períodos, percorreu 12 km e 36 km. O total de 48 km ao longo de seis dias dá 8 km por dia."
+          ]
+        }
+      }
+    ]
+  }
+}
