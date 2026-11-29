@@ -1,0 +1,107 @@
+{
+  "format": "myteacher-lesson",
+  "version": 1,
+  "publishedAt": "2026-11-29T23:40:27.514Z",
+  "updatedAt": "2026-11-29T23:40:27.514Z",
+  "complete": true,
+  "lesson": {
+    "id": "funcao-afim",
+    "title": "Função afim e taxa de variação",
+    "objective": "Interpretar o valor inicial, a taxa de variação e a interseção de duas relações afins.",
+    "summary": "Leia uma reta e interprete a taxa e o valor inicial de uma função.",
+    "subject": "Matemática",
+    "minutes": 10,
+    "source": "library",
+    "plan": [
+      {
+        "title": "O que são o coeficiente e o valor inicial?",
+        "goal": "Relacionar os termos de uma função afim à situação que eles descrevem."
+      },
+      {
+        "title": "Quando duas opções dão o mesmo valor?",
+        "goal": "Determinar e conferir uma situação de igualdade entre duas relações."
+      }
+    ],
+    "steps": [
+      {
+        "id": "valor-inicial-e-taxa",
+        "title": "O que são o coeficiente e o valor inicial?",
+        "explanation": "Em y = ax + b, substitua x por zero para descobrir o valor inicial b. A cada aumento de uma unidade em x, o valor de y muda em a unidades. Quando a é positivo, a reta sobe da esquerda para a direita.",
+        "example": "Um estacionamento cobra R$ 7 na entrada mais R$ 3 por hora. O custo y após x horas é y = 3x + 7. Em duas horas, y = 13.",
+        "question": "Um tanque contém 18 litros e recebe mais 4 litros por minuto. Quantos litros haverá depois de cinco minutos, sem transbordamento?",
+        "options": [
+          "22 litros",
+          "38 litros",
+          "90 litros"
+        ],
+        "answer": 1,
+        "feedback": [
+          "22 litros é o volume após um minuto. A taxa de 4 litros deve ser aplicada durante cinco minutos.",
+          "O tanque recebe 4 × 5 = 20 litros. Com os 18 iniciais, o total é 38 litros.",
+          "Os 18 litros já estavam no tanque. Só a quantidade adicionada a cada minuto é multiplicada pelo tempo."
+        ],
+        "hints": [
+          "Separe a quantidade presente no início da quantidade adicionada.",
+          "A taxa é 4 litros por minuto. Multiplique por cinco e some os 18 litros iniciais."
+        ],
+        "purpose": "Relacionar os termos de uma função afim à situação que eles descrevem.",
+        "review": {
+          "question": "Uma rampa tem altura y = 0,5x + 1, com x e y medidos em metros. Qual é a altura quando x = 6?",
+          "options": [
+            "3 m",
+            "7 m",
+            "4 m"
+          ],
+          "answer": 2,
+          "feedback": [
+            "3 m é o ganho de altura. Some a altura inicial de 1 m.",
+            "O ganho é de 0,5 m a cada metro horizontal, então multiplique 6 por 0,5 antes de somar 1.",
+            "A altura vale 0,5 × 6 + 1 = 4 m."
+          ]
+        },
+        "visual": {
+          "type": "linear",
+          "slope": 3,
+          "intercept": 7
+        }
+      },
+      {
+        "id": "cruzamento",
+        "title": "Quando duas opções dão o mesmo valor?",
+        "explanation": "Para encontrar quando dois custos são iguais, iguale as expressões e resolva para x. Se as taxas de variação forem diferentes, as retas se cruzam em um único ponto. Verifique se o x encontrado faz sentido na situação e confira os dois custos.",
+        "example": "O plano A cobra R$ 12 fixos mais R$ 4 por uso. O B cobra R$ 6 fixos mais R$ 6 por uso. Em 3 usos, ambos custam R$ 24. Acima de 3 usos, o plano A cresce mais devagar.",
+        "question": "Uma locadora cobra R$ 20 mais R$ 3 por hora no plano A e R$ 5 mais R$ 6 por hora no plano B. Em quantas horas os preços ficam iguais?",
+        "options": [
+          "5 horas",
+          "3 horas",
+          "15 horas"
+        ],
+        "answer": 0,
+        "feedback": [
+          "Em cinco horas, A e B custam R$ 35. A diferença inicial de R$ 15 é compensada em cinco parcelas de R$ 3.",
+          "Em três horas, A custa R$ 29 e B custa R$ 23. A diferença ainda é de R$ 6.",
+          "R$ 15 é a diferença inicial. Como ela diminui R$ 3 por hora, divida 15 por 3."
+        ],
+        "hints": [
+          "Iguale 20 + 3x a 5 + 6x.",
+          "A diferença inicial é R$ 15. A cada hora, essa diferença diminui R$ 3."
+        ],
+        "purpose": "Determinar e conferir uma situação de igualdade entre duas relações.",
+        "review": {
+          "question": "Dois clubes cobram por aulas avulsas. O A cobra R$ 18 fixos mais R$ 2 por aula. O B cobra R$ 6 fixos mais R$ 5 por aula. Em quantas aulas os valores empatam?",
+          "options": [
+            "3 aulas",
+            "4 aulas",
+            "6 aulas"
+          ],
+          "answer": 1,
+          "feedback": [
+            "Após três aulas, os preços são R$ 24 e R$ 21, ainda separados por R$ 3.",
+            "A diferença de R$ 12 é reduzida em R$ 3 por aula. Em quatro aulas ambos custam R$ 26.",
+            "Em seis aulas os valores já se inverteram. O empate ocorre antes, quando 12 ÷ 3 aulas foram feitas."
+          ]
+        }
+      }
+    ]
+  }
+}
