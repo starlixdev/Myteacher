@@ -1,0 +1,89 @@
+{
+  "format": "myteacher-lesson",
+  "version": 1,
+  "publishedAt": "2026-11-30T02:26:56.950Z",
+  "updatedAt": "2026-11-30T02:26:56.950Z",
+  "complete": false,
+  "lesson": {
+    "id": "ia-20deeed9-917a-4334-bff4-7924269a94ff",
+    "title": "Porcentagens no dia a dia",
+    "objective": "Interpretar uma porcentagem, calcular o desconto e determinar o preço final, registrando se a resolução ocorreu com ajuda ou de forma independente.",
+    "summary": "Você usará explicação, exemplo resolvido, dicas e revisão para estudar descontos. Uma retomada após um intervalo permitirá observar a retenção.",
+    "subject": "Aula personalizada",
+    "minutes": 10,
+    "source": "ai",
+    "plan": [
+      {
+        "title": "1. Interpretar e calcular descontos",
+        "goal": "Relacionar porcentagem a uma parte de 100 e distinguir o valor do desconto do preço final."
+      },
+      {
+        "title": "2. Aplicar em uma situação nova",
+        "goal": "Usar porcentagens para comparar ofertas de um mesmo produto em duas lojas e justificar a escolha; depois, retomar o conceito após um intervalo para verificar a retenção."
+      }
+    ],
+    "steps": [
+      {
+        "id": "etapa-1",
+        "title": "1. Interpretar e calcular descontos",
+        "explanation": "Para começar, você precisa reconhecer valores em reais, dividir, multiplicar e subtrair. Vamos usar essas operações em duas decisões: descobrir quanto será retirado do preço e quanto restará pagar.\n\nPorcentagem significa uma quantidade a cada 100. Assim, 10% representam 10 de cada 100 partes iguais de um total. Em uma compra, o total usado como referência é o preço sobre o qual o desconto será calculado.\n\nPara calcular um desconto, multiplique o preço inicial pelo número da porcentagem e divida por 100. Esse resultado é o valor retirado. Depois, subtraia o desconto do preço inicial para encontrar o preço final.\n\nPreço final = preço inicial − valor do desconto.\n\nAntes de escolher uma alternativa, identifique o que a pergunta solicita: o valor economizado ou o valor a pagar. São quantidades diferentes.\n\nTente a atividade e preserve sua primeira tentativa. Se precisar, consulte uma dica por vez e registre o que mudou no seu raciocínio. Resolver com dicas mostra desempenho com ajuda. Resolver outra questão sem consultar apoio fornece evidência de desempenho independente naquele momento.\n\nA retenção precisa ser observada em uma nova tentativa após um intervalo, sem reler a resolução antes. Um acerto logo depois do exemplo, sozinho, ainda não demonstra retenção.",
+        "example": "Um ingresso custa R$ 50,00 e tem desconto de 10%. Quanto será pago?\n\nPrimeiro, calculamos o desconto:\n50 × 10 ÷ 100 = 5.\nO desconto é de R$ 5,00.\n\nDepois, retiramos esse valor do preço inicial:\n50 − 5 = 45.\nO preço final é R$ 45,00.\n\nPodemos conferir: R$ 5,00 de desconto mais R$ 45,00 pagos recompõem os R$ 50,00 iniciais.",
+        "question": "Uma camiseta custa R$ 80,00 e está com desconto de 25% sobre esse preço. Quanto será pago pela camiseta?",
+        "options": [
+          "R$ 20,00",
+          "R$ 60,00",
+          "R$ 55,00"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Confira se você encontrou apenas a parte retirada do preço. A pergunta pede quanto resta pagar depois do desconto.",
+          "Você distinguiu o valor do desconto do preço final e calculou o que resta pagar.",
+          "Verifique se você tratou 25% como R$ 25,00. Uma porcentagem depende do preço inicial: calcule primeiro a parte correspondente ao desconto."
+        ],
+        "hints": [
+          "A pergunta pede o valor a pagar. Depois de encontrar o desconto, ainda será necessário retirá-lo do preço inicial.",
+          "25% correspondem a um quarto do total. Divida o preço inicial por 4 para encontrar o desconto e depois subtraia essa parte do preço inicial."
+        ],
+        "purpose": "Aprender a distinguir a parte economizada do valor que será pago em uma compra com desconto.",
+        "review": {
+          "question": "Uma mochila custa R$ 120,00. A loja oferece desconto de 10% sobre esse preço. Qual é o preço final?",
+          "options": [
+            "R$ 108,00",
+            "R$ 12,00",
+            "R$ 110,00"
+          ],
+          "answer": 0,
+          "feedback": [
+            "Você calculou a parte correspondente ao desconto e a retirou do preço inicial.",
+            "Confira se esse valor corresponde à economia. Para responder, falta calcular quanto resta pagar.",
+            "10% não significam retirar sempre R$ 10,00. Calcule essa porcentagem do preço da mochila antes de fazer a subtração."
+          ]
+        },
+        "content": [
+          {
+            "type": "table",
+            "title": "Como interpretar suas tentativas",
+            "columns": [
+              "Condição da tentativa",
+              "O que ela permite observar"
+            ],
+            "rows": [
+              [
+                "Resolução com exemplo, dicas ou orientação",
+                "Desempenho com ajuda: você conseguiu avançar usando apoio."
+              ],
+              [
+                "Resolução de outra questão sem consultar apoio",
+                "Desempenho independente: você conseguiu usar o conceito sozinho naquele momento."
+              ],
+              [
+                "Resolução de uma nova questão após um intervalo, sem reler antes",
+                "Retenção: você conseguiu recuperar e usar o que estudou."
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
