@@ -2,8 +2,8 @@
   "format": "myteacher-lesson",
   "version": 1,
   "publishedAt": "2026-11-30T02:26:56.950Z",
-  "updatedAt": "2026-11-30T02:26:56.950Z",
-  "complete": false,
+  "updatedAt": "2026-11-30T02:28:03.073Z",
+  "complete": true,
   "lesson": {
     "id": "ia-20deeed9-917a-4334-bff4-7924269a94ff",
     "title": "Porcentagens no dia a dia",
@@ -83,6 +83,43 @@
             ]
           }
         ]
+      },
+      {
+        "id": "etapa-2",
+        "title": "2. Aplicar em uma situação nova",
+        "explanation": "Na etapa anterior, o foco era distinguir o valor do desconto do preço final. Agora, você usará essa diferença para comparar duas ofertas do mesmo produto.\n\nPara começar, retome dois pré-requisitos: porcentagem significa uma parte de 100, e o desconto deve ser subtraído do preço anunciado. Se precisar de apoio, lembre que 10% é a décima parte de um valor e 25% é a quarta parte.\n\nO objetivo desta etapa é calcular o preço final em cada loja, escolher a oferta mais econômica e justificar a escolha pela diferença entre os valores a pagar.\n\nEm cada oferta, faça duas contas:\nValor do desconto = preço anunciado × porcentagem ÷ 100.\nPreço final = preço anunciado − valor do desconto.\n\nDepois, compare os preços finais. Um preço anunciado menor ou uma porcentagem de desconto maior, isoladamente, não garante a melhor compra.\n\nAo terminar, registre como resolveu: com ajuda, se usou dicas, exemplo ou orientação; de forma independente, se resolveu sem esses apoios. Um acerto com ajuda mostra o que você consegue fazer com apoio. Um acerto independente mostra o que consegue fazer sem apoio naquele momento.\n\nPara verificar a retenção, retome a questão de revisão após um intervalo, por exemplo, no dia seguinte, antes de consultar esta explicação. Esse resultado deve ser registrado separadamente, indicando também se houve ajuda.",
+        "example": "Um mesmo livro está à venda em duas livrarias, sem cobrança de frete.\n\nNa livraria Sol, ele custa R$ 60,00, com 20% de desconto. O desconto é 60 × 20 ÷ 100 = R$ 12,00. O preço final é 60 − 12 = R$ 48,00.\n\nNa livraria Lua, ele custa R$ 55,00, com 10% de desconto. O desconto é 55 × 10 ÷ 100 = R$ 5,50. O preço final é 55 − 5,50 = R$ 49,50.\n\nA livraria Sol oferece a compra mais econômica, pois R$ 48,00 é menor que R$ 49,50. A economia é de R$ 1,50. A justificativa usa os valores a pagar depois dos descontos.",
+        "question": "O mesmo modelo de tênis custa R$ 240,00 na loja A, com 25% de desconto, e R$ 220,00 na loja B, com 15% de desconto. As duas oferecem frete grátis e as mesmas condições de pagamento. Qual opção identifica a compra mais econômica e justifica a escolha?",
+        "options": [
+          "Loja B, porque o preço antes do desconto é R$ 20,00 menor.",
+          "As duas lojas, porque os descontos deixam os preços finais iguais.",
+          "Loja A, porque seu preço final é R$ 7,00 menor."
+        ],
+        "answer": 2,
+        "feedback": [
+          "O preço anunciado é apenas o ponto de partida. Calcule o desconto sobre o preço de cada loja e compare os valores que serão pagos.",
+          "Descontos diferentes sobre preços diferentes precisam ser calculados separadamente. Confira quanto resta pagar em cada loja antes de concluir que há empate.",
+          "Você comparou os preços finais e identificou a diferença entre eles. Essa comparação justifica a escolha mais econômica."
+        ],
+        "hints": [
+          "Calcule cada desconto sobre o preço da própria loja. Para facilitar, 25% corresponde à quarta parte; 15% pode ser calculado somando 10% e 5%.",
+          "Subtraia cada desconto do respectivo preço anunciado. Compare os dois resultados e subtraia o menor do maior para encontrar a economia."
+        ],
+        "purpose": "Usar porcentagens para justificar uma escolha de compra e distinguir resolução com ajuda, resolução independente e retenção após um intervalo.",
+        "review": {
+          "question": "Para retomar após um intervalo, tente resolver sem consultar o exemplo: a mesma garrafa térmica custa R$ 90,00 na loja C, com 20% de desconto, e R$ 80,00 na loja D, com 5% de desconto. Não há frete nem outras cobranças. Qual compra é mais econômica?",
+          "options": [
+            "A da loja C, pois o preço final é R$ 4,00 menor.",
+            "A da loja D, pois o preço anunciado é R$ 10,00 menor.",
+            "As duas têm o mesmo preço final."
+          ],
+          "answer": 0,
+          "feedback": [
+            "Você aplicou os descontos aos respectivos preços e comparou os valores finais. Registre também se resolveu sem ajuda após o intervalo.",
+            "A diferença entre os preços anunciados não determina a economia final. Aplique o desconto de cada loja antes de comparar.",
+            "Para verificar um possível empate, calcule separadamente os descontos e subtraia cada um do respectivo preço anunciado."
+          ]
+        }
       }
     ]
   }
