@@ -1,0 +1,65 @@
+{
+  "format": "myteacher-lesson",
+  "version": 1,
+  "publishedAt": "2026-11-30T01:59:49.509Z",
+  "updatedAt": "2026-11-30T01:59:49.509Z",
+  "complete": false,
+  "lesson": {
+    "id": "ia-e2b8ad87-4e10-49d7-aa92-3cad1321ee19",
+    "title": "Porcentagens no dia a dia",
+    "objective": "Interpretar porcentagens de uma quantidade e calcular o desconto e o preço final em compras simples.",
+    "summary": "Pré-requisitos: reconhecer o total, dividir por 10 e multiplicar números naturais. Primeiro, vamos calcular partes de uma quantidade. Acertar com dicas indica desempenho com ajuda; resolver sem apoio indica desempenho independente; resolver uma nova questão após um intervalo fornece evidência de retenção.",
+    "subject": "Aula personalizada",
+    "minutes": 10,
+    "source": "ai",
+    "plan": [
+      {
+        "title": "1. Interpretar e calcular porcentagens",
+        "goal": "Dado um total, calcular uma porcentagem usando 10% como referência."
+      },
+      {
+        "title": "2. Aplicar porcentagens em uma compra",
+        "goal": "Em uma nova situação de compra, calcular um desconto e determinar o preço final."
+      }
+    ],
+    "steps": [
+      {
+        "id": "etapa-1",
+        "title": "1. Interpretar e calcular porcentagens",
+        "explanation": "Porcentagem representa uma quantidade em cada 100 partes iguais. Podemos usar 10% como referência: para calcular 10% de um total, dividimos esse total por 10. Depois, multiplicamos essa parte conforme a porcentagem desejada.",
+        "example": "Uma caixa tem 50 lápis, e 30% são verdes. Primeiro, 10% de 50 são 50 ÷ 10 = 5 lápis. Como 30% correspondem a três vezes 10%, temos 3 × 5 = 15 lápis verdes.",
+        "question": "Uma biblioteca recebeu 60 livros. Desses, 20% são de aventura. Quantos livros de aventura ela recebeu?",
+        "options": [
+          "20 livros",
+          "12 livros",
+          "48 livros"
+        ],
+        "answer": 1,
+        "feedback": [
+          "A porcentagem não indica diretamente a quantidade de livros. Use o total recebido para calcular a parte correspondente.",
+          "Você relacionou corretamente a porcentagem ao total para encontrar a quantidade de livros de aventura.",
+          "Confira se você calculou os livros de aventura ou os livros dos outros tipos. A pergunta pede apenas a parte de aventura."
+        ],
+        "hints": [
+          "Identifique o total de livros. A porcentagem deve ser calculada sobre esse total.",
+          "Calcule 10% do total dividindo por 10. Depois, pense em quantas partes de 10% formam 20%."
+        ],
+        "purpose": "Calcular a parte de um total prepara você para descobrir o valor de um desconto.",
+        "review": {
+          "question": "Para verificar a retenção, tente em outro dia, sem consultar o exemplo ou as dicas: um viveiro tem 60 mudas, e 30% são de árvores frutíferas. Quantas mudas são de árvores frutíferas?",
+          "options": [
+            "18 mudas",
+            "42 mudas",
+            "30 mudas"
+          ],
+          "answer": 0,
+          "feedback": [
+            "Você calculou corretamente a parte do total correspondente à porcentagem. Se resolveu após o intervalo e sem apoio, isso fornece evidência de retenção.",
+            "Verifique se o resultado representa as mudas frutíferas ou as demais mudas. Retome qual parte foi solicitada.",
+            "A taxa percentual e a quantidade de mudas representam informações diferentes. Relacione a taxa ao total informado."
+          ]
+        }
+      }
+    ]
+  }
+}
