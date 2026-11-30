@@ -2,8 +2,8 @@
   "format": "myteacher-lesson",
   "version": 1,
   "publishedAt": "2026-11-30T01:59:49.509Z",
-  "updatedAt": "2026-11-30T01:59:49.509Z",
-  "complete": false,
+  "updatedAt": "2026-11-30T02:08:41.962Z",
+  "complete": true,
   "lesson": {
     "id": "ia-e2b8ad87-4e10-49d7-aa92-3cad1321ee19",
     "title": "Porcentagens no dia a dia",
@@ -57,6 +57,43 @@
             "Você calculou corretamente a parte do total correspondente à porcentagem. Se resolveu após o intervalo e sem apoio, isso fornece evidência de retenção.",
             "Verifique se o resultado representa as mudas frutíferas ou as demais mudas. Retome qual parte foi solicitada.",
             "A taxa percentual e a quantidade de mudas representam informações diferentes. Relacione a taxa ao total informado."
+          ]
+        }
+      },
+      {
+        "id": "etapa-2",
+        "title": "2. Aplicar porcentagens em uma compra",
+        "explanation": "Na etapa anterior, você contou com apoio para calcular porcentagens usando 10% como referência. Agora, vamos usar essa ideia em uma compra. Você precisa saber calcular 10%, multiplicar e subtrair. O objetivo é calcular o valor do desconto e o preço final. Primeiro, calcule a porcentagem do preço; depois, subtraia esse desconto do preço original. Resolver com dicas mostra desempenho com ajuda; resolver sem consultar mostra desempenho independente nesta atividade. A retenção será verificada em outro dia.",
+        "example": "Uma camiseta custa R$ 80,00 e tem 10% de desconto. Como 80 ÷ 10 = 8, o desconto é de R$ 8,00. O preço final é 80 − 8 = R$ 72,00.",
+        "question": "Uma mochila custa R$ 150,00 e está com 20% de desconto. Qual é o preço final da mochila?",
+        "options": [
+          "R$ 30,00",
+          "R$ 120,00",
+          "R$ 130,00"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Esse valor corresponde ao desconto. Para encontrar o preço final, ainda é necessário subtrair o desconto do preço original.",
+          "Correto. O desconto é de R$ 30,00; subtraindo esse valor de R$ 150,00, o preço final é R$ 120,00.",
+          "Uma porcentagem não é um valor fixo em reais. Calcule quanto representam 20% do preço antes de fazer a subtração."
+        ],
+        "hints": [
+          "Comece calculando 10% do preço da mochila: divida o preço por 10.",
+          "Como 20% é o dobro de 10%, dobre o valor encontrado. Depois, subtraia esse desconto do preço original."
+        ],
+        "purpose": "Aprender a usar porcentagens para descobrir quanto você economiza e quanto paga em uma compra.",
+        "review": {
+          "question": "Em outro dia, tente sem consultar o exemplo ou as dicas: um jogo custa R$ 90,00 e recebe 30% de desconto. Qual é o preço final?",
+          "options": [
+            "R$ 27,00",
+            "R$ 63,00",
+            "R$ 60,00"
+          ],
+          "answer": 1,
+          "feedback": [
+            "Você encontrou o valor do desconto. Ainda falta subtraí-lo do preço original para determinar quanto será pago.",
+            "Correto. O desconto é de R$ 27,00, e o preço final é R$ 63,00. Se você resolveu em outro dia sem consultar apoio, isso é uma evidência de retenção.",
+            "Reconsidere o desconto: 30% não significa retirar R$ 30,00. Encontre 10% do preço, multiplique por três e então faça a subtração."
           ]
         }
       }
